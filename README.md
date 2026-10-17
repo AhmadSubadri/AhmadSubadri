@@ -1,6 +1,6 @@
 ## Hi there! 👋
 
-I'm **Ahmad Subadri, S.Kom** — a developer and Informatics master's student who enjoys building practical, production-ready software and turning research ideas into working systems.
+I'm **Ahmad Subadri** — a developer and Informatics master's student who enjoys building practical, production-ready software and turning research ideas into working systems.
 
 ## About Me
 
