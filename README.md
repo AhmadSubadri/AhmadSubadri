@@ -59,9 +59,13 @@ Building production-grade enterprise web systems, Zero-Knowledge cryptographic S
 
 ---
 
-### GitHub Overview
+### GitHub & Package Highlights
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=AhmadSubadri&show_icons=true&hide_border=true&bg_color=00000000&title_color=4F46E5&icon_color=06B6D4&text_color=64748B" alt="Ahmad Subadri GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AhmadSubadri&layout=compact&hide_border=true&bg_color=00000000&title_color=4F46E5&text_color=64748B" alt="Top Languages" />
+
+![GitHub Followers](https://img.shields.io/github/followers/AhmadSubadri?label=Followers&style=for-the-badge&logo=github&color=22249E)
+![GitHub Stars](https://img.shields.io/github/stars/AhmadSubadri?label=Total%20Stars&style=for-the-badge&logo=github&color=0EA5E9)
+[![Packagist Version](https://img.shields.io/packagist/v/asdev/seal?label=packagist%20asdev%2Fseal&style=for-the-badge&logo=packagist&color=F28D1A)](https://packagist.org/packages/asdev/seal)
+[![npm Version](https://img.shields.io/npm/v/asdev-seal?label=npm%20asdev-seal&style=for-the-badge&logo=npm&color=CB3837)](https://www.npmjs.com/package/asdev-seal)
+
 </div>
